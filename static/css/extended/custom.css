@@ -134,11 +134,15 @@ body {
     }
 }
 
-.project-showcase__figure {
+.index-showcase--single {
+    grid-template-columns: 1fr;
+    grid-template-rows: 320px;
     max-width: 480px;
-    aspect-ratio: 4 / 3;
-    min-height: 0;
-    margin: 28px 0;
+}
+
+.index-showcase--single > .index-showcase__figure {
+    grid-column: 1;
+    grid-row: 1;
 }
 
 .copper {
