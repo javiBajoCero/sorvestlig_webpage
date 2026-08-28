@@ -8,6 +8,13 @@ Lider tecnico de los sensores MASENTINEL para subestaciones, iniciado en marzo d
 
 Enlace del proyecto: [masensetech.com](https://masensetech.com/)
 
+<figure class="index-showcase__figure project-showcase__figure">
+    <a class="index-showcase__link" href="/images/masentinel-thermalcamera.jpg" target="_blank" rel="noopener">
+        <img src="/images/masentinel-thermalcamera.jpg" alt="Placa prototipo de la camara termica MASENTINEL" />
+        <span class="index-showcase__label">Prototipo de camara termica</span>
+    </a>
+</figure>
+
 ## Resumen
 
 Liderazgo tecnico de extremo a extremo para sistemas de sensado MASENTINEL en subestaciones electricas.

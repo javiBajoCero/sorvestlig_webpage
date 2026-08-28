@@ -8,6 +8,13 @@ Teknisk leder for MASENTINEL-sensorer for nettstasjoner, startet i mars 2026.
 
 Prosjektlenke: [masensetech.com](https://masensetech.com/)
 
+<figure class="index-showcase__figure project-showcase__figure">
+    <a class="index-showcase__link" href="/images/masentinel-thermalcamera.jpg" target="_blank" rel="noopener">
+        <img src="/images/masentinel-thermalcamera.jpg" alt="MASENTINEL termisk kamera-prototypekort" />
+        <span class="index-showcase__label">Termisk kamera-prototype</span>
+    </a>
+</figure>
+
 ## Oversikt
 
 Helhetlig teknisk ledelse for MASENTINEL sensorsystemer i kraftnettets nettstasjoner.

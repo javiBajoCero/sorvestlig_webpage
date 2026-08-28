@@ -134,6 +134,13 @@ body {
     }
 }
 
+.project-showcase__figure {
+    max-width: 480px;
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+    margin: 28px 0;
+}
+
 .copper {
     color: #b87333;
 }
