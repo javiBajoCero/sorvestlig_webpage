@@ -2,7 +2,10 @@
 title: "Cloud and Embedded Systems Engineer (IoT / Energy Platforms)"
 date: 2026-07-31
 translationKey: "career-masense-cloud-embedded-1"
+closed: true
 ---
+
+**This position has been filled. We are not looking for more applicants right now.**
 
 We are hiring this profile for MASENSE in Madrid.
 
@@ -54,4 +57,4 @@ Proven experience designing, deploying, and maintaining cloud systems that inter
 - Strong Git-based workflow experience.
 - Experience interfacing with or running local/cloud AI agents with a frugal mindset.
 
-[Apply](mailto:info@masensetech.com?subject=Application%20-%20Cloud%20%26%20Embedded%20Systems%20Engineer) - Please be nice: we review every application manually. Do not send bloated AI text, just be a real person.
+This position is closed and no longer accepting applications.

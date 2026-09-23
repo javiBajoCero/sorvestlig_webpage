@@ -2,7 +2,10 @@
 title: "Ingeniero/a Cloud y Sistemas Embebidos (IoT / Energia)"
 date: 2026-07-31
 translationKey: "career-masense-cloud-embedded-1"
+closed: true
 ---
+
+**Esta posicion ya ha sido cubierta. No estamos buscando mas candidatos por ahora.**
 
 Buscamos este perfil para MASENSE en Madrid.
 
@@ -54,4 +57,4 @@ Experiencia demostrable disenando, desplegando y manteniendo sistemas cloud que 
 - Experiencia solida con flujos de trabajo basados en Git.
 - Experiencia interfaceando o ejecutando agentes de IA locales o en cloud, con enfoque frugal.
 
-[Aplicar](mailto:info@masensetech.com?subject=Candidatura%20-%20Cloud%20%26%20Embedded%20Systems%20Engineer) - Por favor, se amable: revisamos cada candidatura manualmente. No envies texto inflado con IA, solo se una persona real.
+Esta posicion esta cerrada y ya no acepta candidaturas.

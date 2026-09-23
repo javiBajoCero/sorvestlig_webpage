@@ -199,6 +199,39 @@ body {
     flex: 1 0 auto;
 }
 
+.post-item--closed {
+    opacity: 0.5;
+}
+
+.post-item--closed .post-title,
+.post-item--closed .post-day {
+    color: #888 !important;
+}
+
+.post-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 1px 8px;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    vertical-align: middle;
+}
+
+.post-badge--closed {
+    color: #888;
+    border: 1px solid #888;
+}
+
+.funding-banner {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 24px 0;
+}
+
 .header__inner {
     width: 100%;
     max-width: none;

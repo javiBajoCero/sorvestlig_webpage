@@ -2,7 +2,10 @@
 title: "Hardware Prototyping and Production Testing Engineer"
 date: 2026-07-31
 translationKey: "career-masense-hardware-1"
+closed: true
 ---
+
+**This position has been filled. We are not looking for more applicants right now.**
 
 We are hiring this profile for MASENSE in Madrid.
 
@@ -49,4 +52,4 @@ We are looking for hands-on experience in production electronics testing and har
 - Python scripting for testing.
 - Familiarity with Git.
 
-[Apply](mailto:info@masensetech.com?subject=Application%20-%20Hardware%20Prototyping%20and%20Production%20Testing%20Engineer) - Please be nice: we review every application manually. Do not send bloated AI text, just be a real person.
+This position is closed and no longer accepting applications.

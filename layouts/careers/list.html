@@ -1,0 +1,42 @@
+{{ define "main" }}
+    {{ $paginator := .Paginate .Data.Pages }}
+
+    <div class="content">
+        <main class="posts">
+            <h1>{{ .Title }}</h1>
+
+            {{ if .Content }}
+                <div class="content">{{ .Content }}</div>
+            {{ end }}
+
+            {{ range $paginator.Pages.GroupByDate "2006" }}
+                <div class="posts-group">
+                    <div class="post-year">{{ .Key }}</div>
+
+                    <ul class="posts-list">
+                        {{ range .Pages }}
+                            <li class="post-item{{ if .Params.closed }} post-item--closed{{ end }}">
+                                <a href="{{.Permalink}}" class="post-item-inner">
+                                    <span class="post-title">
+                                        {{.Title}}
+                                        {{ if .Params.closed }}
+                                            <span class="post-badge post-badge--closed">{{ i18n "positionClosed" }}</span>
+                                        {{ end }}
+                                    </span>
+                                    <span class="post-day">
+                                        {{ if .Site.Params.dateformShort }}
+                                            {{ time.Format .Site.Params.dateformShort .Date }}
+                                        {{ else }}
+                                            {{ time.Format "Jan 2" .Date }}
+                                        {{ end }}
+                                    </span>
+                                </a>
+                            </li>
+                        {{ end }}
+                    </ul>
+                </div>
+            {{ end }}
+        {{ partial "pagination-list.html" . }}
+        </main>
+    </div>
+{{ end }}

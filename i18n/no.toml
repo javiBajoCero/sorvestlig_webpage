@@ -30,3 +30,6 @@ other = "Sist oppdatert"
 [pagination]
 newerPosts = "Nyere innlegg"
 olderPosts = "Eldre innlegg"
+
+[positionClosed]
+other = "Stengt"

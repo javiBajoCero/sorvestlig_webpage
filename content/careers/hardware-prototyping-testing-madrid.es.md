@@ -2,7 +2,10 @@
 title: "Ingeniero/a de Prototipado Hardware y Testing de Produccion Electronica"
 date: 2026-07-31
 translationKey: "career-masense-hardware-1"
+closed: true
 ---
+
+**Esta posicion ya ha sido cubierta. No estamos buscando mas candidatos por ahora.**
 
 Buscamos este perfil para MASENSE en Madrid.
 
@@ -49,4 +52,4 @@ Buscamos experiencia demostrable en testing de produccion electronica y prototip
 - Scripting en Python orientado a testing.
 - Familiaridad con Git.
 
-[Aplicar](mailto:info@masensetech.com?subject=Candidatura%20-%20Hardware%20Prototyping%20and%20Production%20Testing%20Engineer) - Por favor, se amable: revisamos cada candidatura manualmente. No envies texto inflado con IA, solo se una persona real.
+Esta posicion esta cerrada y ya no acepta candidaturas.

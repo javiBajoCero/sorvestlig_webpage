@@ -2,7 +2,10 @@
 title: "Cloud- og Embedded Systems Engineer (IoT / Energiplattformer)"
 date: 2026-07-31
 translationKey: "career-masense-cloud-embedded-1"
+closed: true
 ---
+
+**Denne stillingen er besatt. Vi ser ikke etter flere sokere na.**
 
 Vi ser etter denne profilen for MASENSE i Madrid.
 
@@ -54,4 +57,4 @@ Dokumentert erfaring med design, utrulling og drift av cloud-systemer som samhan
 - Solid erfaring med Git-baserte arbeidsflyter.
 - Erfaring med a interface med, eller kjore, lokale/cloud-baserte AI-agenter med frugal tilnaerming.
 
-[Sok](mailto:info@masensetech.com?subject=Soknad%20-%20Cloud%20%26%20Embedded%20Systems%20Engineer) - Vaer hyggelig: vi vurderer hver soknad manuelt. Ikke send oppblast AI-tekst, bare vaer et ekte menneske.
+Denne stillingen er stengt og tar ikke lenger imot soknader.
