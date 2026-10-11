@@ -8,13 +8,13 @@ translationKey: "project-ultrasound-pd-1"
 
 ## Overview
 
-The company develops partial discharge sensors for power and grid infrastructure applications, with an initial focus on small-scale production and pilot deployments.
+The company develops partial discharge ultrasound sensors for power transformers in substations, with an initial focus on small-scale production and pilot deployments.
 
-The goal is to collaborate with grid operators such as Statnett and other relevant DSOs from across the EU that are interested in testing and evaluating new sensor technology in-house.
+The goal is to collaborate with TSOs and relevant DSOs in Norway and across the EU interested in testing and evaluating new sensor technology in-house.
 
 ## Customer need
 
-Reliable condition monitoring and early fault detection in electrical infrastructure.
+Reliable condition monitoring and early fault detection in power transformers (oil- or air-insulated), covering everything from transmission-level installations (300-420 kV) to distribution-level transformers (12-132 kV).
 
 ## Key challenge
 
@@ -22,5 +22,7 @@ A key challenge in this market is not only the sensor hardware itself, but succe
 
 ## Approach
 
-We focus on practical, integration-oriented engineering to reduce these barriers and make deployment simpler for operators.
+We move fast: build fast, iterate fast, and learn from mistakes fast.
+
+We own hardware design and manufacturing, firmware, and software in-house. What's missing is validation in a real high-voltage lab.
 

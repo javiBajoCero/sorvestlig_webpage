@@ -8,13 +8,13 @@ translationKey: "project-ultrasound-pd-1"
 
 ## Resumen
 
-La empresa desarrolla sensores de descargas parciales para aplicaciones de infraestructura electrica y de red, con un enfoque inicial en produccion a pequena escala y despliegues piloto.
+La empresa desarrolla sensores de ultrasonido para deteccion de descargas parciales en transformadores de potencia (subestaciones), con un enfoque inicial en produccion a pequena escala y despliegues piloto.
 
-El objetivo es colaborar con operadores de red como Statnett y otras DSOs relevantes de toda la UE interesadas en probar y evaluar nueva tecnologia de sensores en sus propias instalaciones.
+El objetivo es colaborar con TSOs y DSOs relevantes de Noruega y de toda la UE interesados en probar y evaluar nueva tecnologia de sensores en sus propias instalaciones.
 
 ## Necesidad del cliente
 
-Monitorizacion de estado fiable y deteccion temprana de fallos en infraestructura electrica.
+Monitorizacion de estado fiable y deteccion temprana de fallos en transformadores de potencia (aislados en aceite o en aire), desde instalaciones de transmision (300-420 kV) hasta transformadores de distribucion (12-132 kV).
 
 ## Reto clave
 
@@ -22,5 +22,7 @@ Un reto clave en este mercado no es solo el hardware del sensor en si, sino la i
 
 ## Enfoque
 
-Nos centramos en ingenieria practica orientada a la integracion para reducir estas barreras y simplificar el despliegue para los operadores.
+Vamos rapido: construimos rapido, iteramos rapido y aprendemos rapido de los errores.
+
+Tenemos en casa el diseno y fabricacion del hardware, el firmware y el software. Lo que falta es validacion en un laboratorio de alta tension real.
 

@@ -8,13 +8,13 @@ translationKey: "project-ultrasound-pd-1"
 
 ## Oversikt
 
-Selskapet utvikler sensorer for delvis utladning (partial discharge) for kraft- og nettinfrastruktur, med et innledende fokus pa smaskala produksjon og pilotutrullinger.
+Selskapet utvikler ultralydsensorer for delvis utladning i krafttransformatorer (nettstasjoner), med et innledende fokus pa smaskala produksjon og pilotutrullinger.
 
-Malet er a samarbeide med nettoperatorer som Statnett og andre relevante DSO-er i hele EU som er interessert i a teste og evaluere ny sensorteknologi i egen drift.
+Malet er a samarbeide med TSO-er og relevante DSO-er i Norge og i resten av EU som er interessert i a teste og evaluere ny sensorteknologi i egen drift.
 
 ## Kundebehov
 
-Palitelig tilstandsovervaking og tidlig feildeteksjon i elektrisk infrastruktur.
+Palitelig tilstandsovervaking og tidlig feildeteksjon i krafttransformatorer (olje- eller luftisolerte), fra transmisjonsanlegg (300-420 kV) til distribusjonstransformatorer (12-132 kV).
 
 ## Nokkelutfordring
 
@@ -22,5 +22,7 @@ En nokkelutfordring i dette markedet er ikke bare selve sensormaskinvaren, men v
 
 ## Tilnaerming
 
-Vi fokuserer pa praktisk, integrasjonsorientert ingeniorarbeid for a redusere disse barrierene og gjore utrulling enklere for operatorene.
+Vi jobber raskt: vi bygger raskt, itererer raskt og laerer raskt av feilene vare.
+
+Vi eier maskinvaredesign og -produksjon, fastvare og programvare selv. Det som mangler er validering i et ekte hoyspenningslaboratorium.
 
