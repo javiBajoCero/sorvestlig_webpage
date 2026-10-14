@@ -232,6 +232,34 @@ body {
     margin: 24px 0;
 }
 
+.project-figure {
+    max-width: 520px;
+    margin: 32px 0;
+    border-top: 2px solid rgba(184, 115, 51, 0.65);
+    background: transparent;
+}
+
+.project-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: grayscale(100%) sepia(100%) saturate(220%) hue-rotate(340deg) brightness(0.9) contrast(1.05);
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.project-figure:hover img {
+    filter: grayscale(100%) sepia(100%) saturate(250%) hue-rotate(340deg) brightness(0.88) contrast(1.1);
+    transform: scale(1.01);
+}
+
+.project-figure figcaption {
+    padding: 10px 2px 0;
+    color: inherit;
+    opacity: 0.55;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
 .header__inner {
     width: 100%;
     max-width: none;

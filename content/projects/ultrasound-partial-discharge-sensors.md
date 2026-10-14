@@ -26,3 +26,8 @@ We move fast: build fast, iterate fast, and learn from mistakes fast.
 
 We own hardware design and manufacturing, firmware, and software in-house. What's missing is validation in a real high-voltage lab.
 
+<figure class="project-figure">
+  <img src="/gifs/PD_python.gif" alt="In-house Python acquisition tool showing a live ultrasound spectrum and spectrogram" />
+  <figcaption>Our in-house Python acquisition tool tracking the ultrasound spectrum and spectrogram in real time.</figcaption>
+</figure>
+

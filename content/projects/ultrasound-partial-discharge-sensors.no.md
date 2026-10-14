@@ -26,3 +26,8 @@ Vi jobber raskt: vi bygger raskt, itererer raskt og laerer raskt av feilene vare
 
 Vi eier maskinvaredesign og -produksjon, fastvare og programvare selv. Det som mangler er validering i et ekte hoyspenningslaboratorium.
 
+<figure class="project-figure">
+  <img src="/gifs/PD_python.gif" alt="Egenutviklet Python-verktoy som viser ultralydspekteret og spektrogrammet i sanntid" />
+  <figcaption>Vart egenutviklede Python-verktoy for datainnsamling, som sporer ultralydspekteret og spektrogrammet i sanntid.</figcaption>
+</figure>
+

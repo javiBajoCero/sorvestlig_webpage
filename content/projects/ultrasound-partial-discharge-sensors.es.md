@@ -26,3 +26,8 @@ Vamos rapido: construimos rapido, iteramos rapido y aprendemos rapido de los err
 
 Tenemos en casa el diseno y fabricacion del hardware, el firmware y el software. Lo que falta es validacion en un laboratorio de alta tension real.
 
+<figure class="project-figure">
+  <img src="/gifs/PD_python.gif" alt="Herramienta de adquisicion en Python desarrollada in-house, mostrando el espectro y espectrograma de ultrasonido en directo" />
+  <figcaption>Nuestra herramienta de adquisicion en Python, desarrollada in-house, siguiendo el espectro y el espectrograma de ultrasonido en tiempo real.</figcaption>
+</figure>
+
