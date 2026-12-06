@@ -22,12 +22,21 @@ Un reto clave en este mercado no es solo el hardware del sensor en si, sino la i
 
 ## Enfoque
 
-Vamos rapido: construimos rapido, iteramos rapido y aprendemos rapido de los errores.
+Disenamos y construimos todo nosotros mismos: la placa del sensor, el firmware y el software de adquisicion.
 
-Tenemos en casa el diseno y fabricacion del hardware, el firmware y el software. Lo que falta es validacion en un laboratorio de alta tension real.
+La placa actual integra en un solo PCB el front-end del microfono, un microcontrolador STM32U385 y la red PoE. Un solo cable Ethernet da al sensor alimentacion y datos a la vez, asi que se conecta directamente a la red que ya existe en la subestacion, sin cableado extra.
+
+Lo que todavia falta es validarlo en un laboratorio de alta tension real.
 
 <figure class="project-figure">
   <img src="/gifs/PD_python.gif" alt="Herramienta de adquisicion en Python desarrollada in-house, mostrando el espectro y espectrograma de ultrasonido en directo" />
   <figcaption>Nuestra herramienta de adquisicion en Python, desarrollada in-house, siguiendo el espectro y el espectrograma de ultrasonido en tiempo real.</figcaption>
+</figure>
+
+<figure class="project-figure project-figure--video">
+  <video src="/videos/pcb-singleboard-3d-preview.mp4" autoplay muted loop playsinline controls aria-label="Vista previa 3D del diseno del PCB de una sola placa">
+    Tu navegador no soporta la etiqueta de video.
+  </video>
+  <figcaption>Vista previa 3D de nuestro PCB de una sola placa: front-end del microfono, microcontrolador STM32 y red PoE en una misma placa.</figcaption>
 </figure>
 

@@ -22,12 +22,21 @@ En nokkelutfordring i dette markedet er ikke bare selve sensormaskinvaren, men v
 
 ## Tilnaerming
 
-Vi jobber raskt: vi bygger raskt, itererer raskt og laerer raskt av feilene vare.
+Vi designer og bygger alt selv: sensorkortet, fastvaren og innsamlingsprogramvaren.
 
-Vi eier maskinvaredesign og -produksjon, fastvare og programvare selv. Det som mangler er validering i et ekte hoyspenningslaboratorium.
+Dagens kort samler mikrofon-frontend, en STM32U385-mikrokontroller og PoE-nettverk pa ett og samme kretskort. Ett Ethernet-kabel gir sensoren bade strom og data, sa den kobles rett pa nettverket nettstasjonen allerede har, uten ekstra kabling.
+
+Det som fortsatt mangler er validering i et ekte hoyspenningslaboratorium.
 
 <figure class="project-figure">
   <img src="/gifs/PD_python.gif" alt="Egenutviklet Python-verktoy som viser ultralydspekteret og spektrogrammet i sanntid" />
   <figcaption>Vart egenutviklede Python-verktoy for datainnsamling, som sporer ultralydspekteret og spektrogrammet i sanntid.</figcaption>
+</figure>
+
+<figure class="project-figure project-figure--video">
+  <video src="/videos/pcb-singleboard-3d-preview.mp4" autoplay muted loop playsinline controls aria-label="3D-forhandsvisning av enkeltkort-PCB-designet">
+    Nettleseren din stotter ikke video-elementet.
+  </video>
+  <figcaption>3D-forhandsvisning av enkeltkortet vart: mikrofon-frontend, STM32-mikrokontroller og PoE-nettverk pa ett kort.</figcaption>
 </figure>
 

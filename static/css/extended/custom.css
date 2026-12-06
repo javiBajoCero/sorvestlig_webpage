@@ -252,6 +252,12 @@ body {
     transform: scale(1.01);
 }
 
+.project-figure video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .project-figure figcaption {
     padding: 10px 2px 0;
     color: inherit;
