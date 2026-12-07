@@ -5,14 +5,16 @@ translationKey: "career-masense-cloud-embedded-1"
 closed: true
 ---
 
-**This position has been filled. We are not looking for more applicants right now.**
+<p class="notice">This position has been filled. We are not looking for more applicants right now.</p>
 
-We are hiring this profile for MASENSE in Madrid.
+This role was for MASENSE in Madrid.
 
-- Employment type: Full-time
-- Work mode: On-site / Hybrid
-- Location: Madrid
-- Flexibility: Remote and on-site
+<dl class="project-facts">
+  <div><dt>Employment type</dt><dd>Full-time</dd></div>
+  <div><dt>Work mode</dt><dd>On-site / Hybrid</dd></div>
+  <div><dt>Location</dt><dd>Madrid</dd></div>
+  <div><dt>Flexibility</dt><dd>Remote and on-site</dd></div>
+</dl>
 
 Own the cloud backbone behind connected devices, taking systems from first deployment to reliable production operation.
 
@@ -56,5 +58,3 @@ Proven experience designing, deploying, and maintaining cloud systems that inter
 - Python scripting for testing.
 - Strong Git-based workflow experience.
 - Experience interfacing with or running local/cloud AI agents with a frugal mindset.
-
-This position is closed and no longer accepting applications.

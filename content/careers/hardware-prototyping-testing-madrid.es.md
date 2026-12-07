@@ -5,14 +5,16 @@ translationKey: "career-masense-hardware-1"
 closed: true
 ---
 
-**Esta posicion ya ha sido cubierta. No estamos buscando mas candidatos por ahora.**
+<p class="notice">Esta posicion ya ha sido cubierta. No estamos buscando mas candidatos por ahora.</p>
 
-Buscamos este perfil para MASENSE en Madrid.
+Este puesto era para MASENSE en Madrid.
 
-- Jornada: Completa
-- Modalidad: Presencial / Hibrido
-- Ubicacion: Madrid
-- Flexibilidad: Presencial para debugging y produccion; flexible/remoto en fases de diseno
+<dl class="project-facts">
+  <div><dt>Jornada</dt><dd>Completa</dd></div>
+  <div><dt>Modalidad</dt><dd>Presencial / Hibrido</dd></div>
+  <div><dt>Ubicacion</dt><dd>Madrid</dd></div>
+  <div><dt>Flexibilidad</dt><dd>Presencial para debugging y produccion; flexible/remoto en fases de diseno</dd></div>
+</dl>
 
 Experiencia demostrable en testing de produccion electronica y prototipado hardware.
 
@@ -51,5 +53,3 @@ Buscamos experiencia demostrable en testing de produccion electronica y prototip
 - Experiencia con procesos de arranque (booting) y flasheo de MCU.
 - Scripting en Python orientado a testing.
 - Familiaridad con Git.
-
-Esta posicion esta cerrada y ya no acepta candidaturas.

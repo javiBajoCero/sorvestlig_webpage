@@ -5,14 +5,16 @@ translationKey: "career-masense-cloud-embedded-1"
 closed: true
 ---
 
-**Denne stillingen er besatt. Vi ser ikke etter flere sokere na.**
+<p class="notice">Denne stillingen er besatt. Vi ser ikke etter flere sokere na.</p>
 
-Vi ser etter denne profilen for MASENSE i Madrid.
+Stillingen var for MASENSE i Madrid.
 
-- Stillingsform: Heltid
-- Arbeidsform: Kontor / Hybrid
-- Lokasjon: Madrid
-- Fleksibilitet: Remote og kontor
+<dl class="project-facts">
+  <div><dt>Stillingsform</dt><dd>Heltid</dd></div>
+  <div><dt>Arbeidsform</dt><dd>Kontor / Hybrid</dd></div>
+  <div><dt>Lokasjon</dt><dd>Madrid</dd></div>
+  <div><dt>Fleksibilitet</dt><dd>Remote og kontor</dd></div>
+</dl>
 
 Ansvar for cloud-backbone bak tilkoblede enheter, fra forste utrulling til stabil produksjonsdrift.
 
@@ -56,5 +58,3 @@ Dokumentert erfaring med design, utrulling og drift av cloud-systemer som samhan
 - Python-scripting for testing.
 - Solid erfaring med Git-baserte arbeidsflyter.
 - Erfaring med a interface med, eller kjore, lokale/cloud-baserte AI-agenter med frugal tilnaerming.
-
-Denne stillingen er stengt og tar ikke lenger imot soknader.

@@ -233,25 +233,12 @@ body {
 }
 
 .project-figure {
-    max-width: 520px;
-    margin: 32px 0;
+    margin: 0;
     border-top: 2px solid rgba(184, 115, 51, 0.65);
     background: transparent;
 }
 
-.project-figure img {
-    display: block;
-    width: 100%;
-    height: auto;
-    filter: grayscale(100%) sepia(100%) saturate(220%) hue-rotate(340deg) brightness(0.9) contrast(1.05);
-    transition: filter 0.2s ease, transform 0.2s ease;
-}
-
-.project-figure:hover img {
-    filter: grayscale(100%) sepia(100%) saturate(250%) hue-rotate(340deg) brightness(0.88) contrast(1.1);
-    transform: scale(1.01);
-}
-
+.project-figure img,
 .project-figure video {
     display: block;
     width: 100%;
@@ -261,9 +248,140 @@ body {
 .project-figure figcaption {
     padding: 10px 2px 0;
     color: inherit;
-    opacity: 0.55;
+    opacity: 0.6;
     font-size: 0.82rem;
     line-height: 1.45;
+}
+
+/* ---------- Project page layout ---------- */
+
+.post-content h2 {
+    position: relative;
+    margin-top: 56px;
+    padding-top: 14px;
+    color: #e2e2e8;
+    font-size: 1.35rem;
+}
+
+.post-content h2::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 32px;
+    height: 2px;
+    background: #b87333;
+}
+
+.project-hero {
+    margin: 8px 0 32px;
+}
+
+.project-lead {
+    margin: 0 0 24px;
+    color: #d4d4da;
+    font-size: 1.15rem;
+    line-height: 1.65;
+}
+
+.funding-badge {
+    display: block;
+    width: 200px;
+    height: auto;
+    border-radius: 3px;
+}
+
+.project-facts {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    margin: 0 0 28px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.project-facts > div {
+    padding: 14px 16px;
+    background: #232425;
+}
+
+.project-facts dt {
+    margin: 0 0 6px;
+    color: #b87333;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.project-facts dd {
+    margin: 0;
+    color: #d4d4da;
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+
+.project-media {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 24px;
+    align-items: start;
+    margin: 36px 0 8px;
+}
+
+.project-figure--video video {
+    max-height: 520px;
+    object-fit: contain;
+    background: #1b1c1d;
+}
+
+.project-cta {
+    margin: 56px 0 16px;
+    padding: 24px 28px;
+    border-left: 3px solid #b87333;
+    background: rgba(184, 115, 51, 0.07);
+}
+
+.project-cta p {
+    margin: 0 0 18px;
+}
+
+.project-cta .project-cta__label {
+    margin: 0 0 8px;
+    color: #b87333;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.post-content a.project-cta__button {
+    display: inline-block;
+    padding: 9px 20px;
+    border: 1px solid #b87333;
+    border-radius: 3px;
+    color: #f0e6dc;
+    background: #b87333;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.post-content a.project-cta__button:hover {
+    border-color: #b87333;
+    color: #b87333;
+    background: transparent;
+}
+
+@media (max-width: 760px) {
+    .project-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-media {
+        grid-template-columns: 1fr;
+    }
 }
 
 .header__inner {
@@ -345,14 +463,12 @@ body {
 }
 
 .team-member__name {
-    color: inherit;
-    opacity: 0.45;
+    color: #e2e2e8;
     font-size: 0.95rem;
 }
 
 .team-member__role {
-    color: inherit;
-    opacity: 0.38;
+    color: #b87333;
     font-size: 0.78rem;
     letter-spacing: 0.04em;
     text-transform: uppercase;
@@ -360,7 +476,7 @@ body {
 
 .team-member__description {
     color: inherit;
-    opacity: 0.48;
+    opacity: 0.8;
     font-size: 0.82rem;
     line-height: 1.45;
     max-width: 28ch;
@@ -372,14 +488,31 @@ body {
     opacity: 0.88;
 }
 
-.team-member:hover .team-member__name {
-    opacity: 0.7;
+/* ---------- Shared bits for other pages ---------- */
+
+.project-figure--photo {
+    max-width: 520px;
+    margin: 36px 0;
 }
 
-.team-member:hover .team-member__role {
-    opacity: 0.55;
+.project-figure--photo img {
+    filter: grayscale(100%) sepia(100%) saturate(220%) hue-rotate(340deg) brightness(0.9) contrast(1.05);
 }
 
-.team-member:hover .team-member__description {
-    opacity: 0.68;
+.notice {
+    margin: 8px 0 28px;
+    padding: 12px 16px;
+    border-left: 3px solid #777;
+    background: rgba(255, 255, 255, 0.04);
+    font-size: 0.92rem;
 }
+
+.posts > .content {
+    margin: 0 0 32px;
+    opacity: 0.85;
+}
+
+.posts > .content a {
+    border-bottom: 2px solid rgba(184, 115, 51, 0.5);
+}
+

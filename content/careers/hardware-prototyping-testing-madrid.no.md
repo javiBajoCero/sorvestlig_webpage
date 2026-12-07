@@ -5,14 +5,16 @@ translationKey: "career-masense-hardware-1"
 closed: true
 ---
 
-**Denne stillingen er besatt. Vi ser ikke etter flere sokere na.**
+<p class="notice">Denne stillingen er besatt. Vi ser ikke etter flere sokere na.</p>
 
-Vi ser etter denne profilen for MASENSE i Madrid.
+Stillingen var for MASENSE i Madrid.
 
-- Stillingsform: Heltid
-- Arbeidsform: Kontor / Hybrid
-- Lokasjon: Madrid
-- Fleksibilitet: Kontor for debugging og produksjon; fleksibel/remote i designfaser
+<dl class="project-facts">
+  <div><dt>Stillingsform</dt><dd>Heltid</dd></div>
+  <div><dt>Arbeidsform</dt><dd>Kontor / Hybrid</dd></div>
+  <div><dt>Lokasjon</dt><dd>Madrid</dd></div>
+  <div><dt>Fleksibilitet</dt><dd>Kontor for debugging og produksjon; fleksibel/remote i designfaser</dd></div>
+</dl>
 
 Dokumentert erfaring med produksjonstesting av elektronikk og hardware-prototyping.
 
@@ -51,5 +53,3 @@ Vi ser etter praktisk erfaring med produksjonstesting av elektronikk og hardware
 - Erfaring med booting- og flashing-prosesser for MCU.
 - Python-scripting for testing.
 - Kjennskap til Git.
-
-Denne stillingen er stengt og tar ikke lenger imot soknader.

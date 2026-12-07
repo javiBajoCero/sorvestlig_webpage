@@ -7,7 +7,7 @@ S<span class="copper">ø</span>rvestlig Embedded Firmware AS
 </h1>
 We are an electronics engineering company based in Stavanger, Norway, founded in February 2026.
 
-Our main focus is firmware, but we usually end up involved in many parts of product development(Hardware, Systems, Power electronics, energy ...etc), from early concepts and prototypes to production-ready systems.
+Our main focus is firmware, but we usually end up involved in many parts of product development (hardware, systems, power electronics, energy and so on), from early concepts and prototypes to production-ready systems.
 
 We design for real products, not just MVPs.
 

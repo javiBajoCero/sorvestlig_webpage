@@ -5,14 +5,16 @@ translationKey: "career-masense-cloud-embedded-1"
 closed: true
 ---
 
-**Esta posicion ya ha sido cubierta. No estamos buscando mas candidatos por ahora.**
+<p class="notice">Esta posicion ya ha sido cubierta. No estamos buscando mas candidatos por ahora.</p>
 
-Buscamos este perfil para MASENSE en Madrid.
+Este puesto era para MASENSE en Madrid.
 
-- Jornada: Completa
-- Modalidad: Presencial / Hibrido
-- Ubicacion: Madrid
-- Flexibilidad: Remoto y presencial
+<dl class="project-facts">
+  <div><dt>Jornada</dt><dd>Completa</dd></div>
+  <div><dt>Modalidad</dt><dd>Presencial / Hibrido</dd></div>
+  <div><dt>Ubicacion</dt><dd>Madrid</dd></div>
+  <div><dt>Flexibilidad</dt><dd>Remoto y presencial</dd></div>
+</dl>
 
 Responsable del backbone cloud detras de dispositivos conectados, llevando los sistemas desde el primer despliegue hasta una operacion en produccion fiable.
 
@@ -56,5 +58,3 @@ Experiencia demostrable disenando, desplegando y manteniendo sistemas cloud que 
 - Scripting en Python orientado a testing.
 - Experiencia solida con flujos de trabajo basados en Git.
 - Experiencia interfaceando o ejecutando agentes de IA locales o en cloud, con enfoque frugal.
-
-Esta posicion esta cerrada y ya no acepta candidaturas.

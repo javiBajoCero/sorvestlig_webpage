@@ -5,14 +5,16 @@ translationKey: "career-masense-hardware-1"
 closed: true
 ---
 
-**This position has been filled. We are not looking for more applicants right now.**
+<p class="notice">This position has been filled. We are not looking for more applicants right now.</p>
 
-We are hiring this profile for MASENSE in Madrid.
+This role was for MASENSE in Madrid.
 
-- Employment type: Full-time
-- Work mode: On-site / Hybrid
-- Location: Madrid
-- Flexibility: On-site for debugging and production; flexible/remote during design phases
+<dl class="project-facts">
+  <div><dt>Employment type</dt><dd>Full-time</dd></div>
+  <div><dt>Work mode</dt><dd>On-site / Hybrid</dd></div>
+  <div><dt>Location</dt><dd>Madrid</dd></div>
+  <div><dt>Flexibility</dt><dd>On-site for debugging and production; flexible/remote during design phases</dd></div>
+</dl>
 
 Proven experience in production electronics testing and hardware prototyping.
 
@@ -51,5 +53,3 @@ We are looking for hands-on experience in production electronics testing and har
 - Experience with MCU booting and flashing workflows.
 - Python scripting for testing.
 - Familiarity with Git.
-
-This position is closed and no longer accepting applications.

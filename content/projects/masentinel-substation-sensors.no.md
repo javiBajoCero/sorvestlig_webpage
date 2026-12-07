@@ -2,35 +2,29 @@
 title: "MASENTINEL Sensorer For Nettstasjoner"
 date: 2026-03-01
 translationKey: "project-masentinel-1"
+description: "Teknisk leder for MASENTINEL-sensorene for nettstasjoner hos MASENSE, siden mars 2026."
 ---
 
-Teknisk leder for MASENTINEL-sensorer for nettstasjoner, startet i mars 2026.
+<p class="project-lead">Siden mars 2026 har vi vaert teknisk leder for MASENTINEL, en familie sensorer for nettstasjoner utviklet av <a href="https://masensetech.com/" target="_blank" rel="noopener">MASENSE</a>.</p>
 
-Prosjektlenke: [masensetech.com](https://masensetech.com/)
+<dl class="project-facts">
+  <div><dt>Rolle</dt><dd>Teknisk leder</dd></div>
+  <div><dt>Kunde</dt><dd>MASENSE, Madrid</dd></div>
+  <div><dt>Siden</dt><dd>Mars 2026</dd></div>
+  <div><dt>Team</dt><dd>Tre ingeniorer</dd></div>
+</dl>
 
-<div class="index-showcase index-showcase--single" aria-label="MASENTINEL termisk kamera-prototype">
-    <figure class="index-showcase__figure">
-        <a class="index-showcase__link" href="/images/masentinel-thermalcamera.jpg" target="_blank" rel="noopener">
-            <img src="/images/masentinel-thermalcamera.jpg" alt="MASENTINEL termisk kamera-prototypekort" />
-            <span class="index-showcase__label">Termisk kamera-prototype</span>
-        </a>
-    </figure>
-</div>
+## Hva vi gjor
 
-## Oversikt
+Vi har ansvaret for det tekniske fra start til slutt: systemarkitekturen, embedded firmware, retningen pa hardwaredesignet og de tekniske spesifikasjonene.
 
-Helhetlig teknisk ledelse for MASENTINEL sensorsystemer i kraftnettets nettstasjoner.
+I tillegg leder og veileder vi et lite team pa tre ingeniorer i Madrid, med fokus pa a fa ekte enheter i produksjon.
 
-Ansvarsomradet inkluderte arkitekturdefinisjon, firmwareutvikling, hardware-retning og eierskap til tekniske spesifikasjoner.
+<figure class="project-figure project-figure--photo">
+  <img src="/images/masentinel-thermalcamera.jpg" alt="MASENTINEL termisk kamera-prototypekort" loading="lazy" />
+  <figcaption>Prototypekort for det termiske kameraet.</figcaption>
+</figure>
 
-## Teknologier
+## Omrader
 
-- Tilpasset arkitektur
-- Embedded firmware
-- Hardware-design
-- Tekniske spesifikasjoner
-- Kraftelektronikk
-
-## Resultater
-
-Ledet og veiledet et motivert team pa tre ingeniører i Madrid, med leveranser rettet mot produksjon.
+Embedded firmware, hardwaredesign, kraftelektronikk, systemarkitektur og tekniske spesifikasjoner.

@@ -2,35 +2,29 @@
 title: "Sensores MASENTINEL Para Subestaciones"
 date: 2026-03-01
 translationKey: "project-masentinel-1"
+description: "Liderazgo tecnico de los sensores MASENTINEL para subestaciones en MASENSE, desde marzo de 2026."
 ---
 
-Lider tecnico de los sensores MASENTINEL para subestaciones, iniciado en marzo de 2026.
+<p class="project-lead">Desde marzo de 2026 llevamos el liderazgo tecnico de MASENTINEL, una familia de sensores para subestaciones electricas desarrollada por <a href="https://masensetech.com/" target="_blank" rel="noopener">MASENSE</a>.</p>
 
-Enlace del proyecto: [masensetech.com](https://masensetech.com/)
+<dl class="project-facts">
+  <div><dt>Rol</dt><dd>Lider tecnico</dd></div>
+  <div><dt>Cliente</dt><dd>MASENSE, Madrid</dd></div>
+  <div><dt>Desde</dt><dd>Marzo 2026</dd></div>
+  <div><dt>Equipo</dt><dd>Tres ingenieros</dd></div>
+</dl>
 
-<div class="index-showcase index-showcase--single" aria-label="Prototipo de camara termica MASENTINEL">
-    <figure class="index-showcase__figure">
-        <a class="index-showcase__link" href="/images/masentinel-thermalcamera.jpg" target="_blank" rel="noopener">
-            <img src="/images/masentinel-thermalcamera.jpg" alt="Placa prototipo de la camara termica MASENTINEL" />
-            <span class="index-showcase__label">Prototipo de camara termica</span>
-        </a>
-    </figure>
-</div>
+## Que hacemos
 
-## Resumen
+Nos encargamos de la parte tecnica de principio a fin: la arquitectura del sistema, el firmware embebido, la direccion del diseno hardware y las especificaciones tecnicas.
 
-Liderazgo tecnico de extremo a extremo para sistemas de sensado MASENTINEL en subestaciones electricas.
+Ademas dirigimos y acompanamos a un pequeno equipo de tres ingenieros en Madrid, con el foco puesto en llevar unidades reales a produccion.
 
-El alcance incluyo definicion de arquitectura, desarrollo de firmware, direccion de hardware y propiedad de especificaciones tecnicas.
+<figure class="project-figure project-figure--photo">
+  <img src="/images/masentinel-thermalcamera.jpg" alt="Placa prototipo de la camara termica MASENTINEL" loading="lazy" />
+  <figcaption>Placa prototipo de la camara termica.</figcaption>
+</figure>
 
-## Tecnologias
+## Areas
 
-- Arquitectura personalizada
-- Firmware embebido
-- Diseno de hardware
-- Especificaciones tecnicas
-- Electronica de potencia
-
-## Resultados
-
-Gestion y mentoria de un equipo motivado de tres ingenieros en Madrid, entregando ingenieria enfocada a produccion.
+Firmware embebido, diseno hardware, electronica de potencia, arquitectura de sistemas y especificaciones tecnicas.
